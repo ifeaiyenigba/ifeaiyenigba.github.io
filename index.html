@@ -908,3 +908,28 @@ if (githubLink) {
 </script>
 </body>
 </html>
+<!-- Portfolio refinement: editorial palette, readable contrast, featured ticketing project -->
+<style>
+:root{--bg:#121411;--surface:#1a1d19;--border:#363c35;--accent:#c9a86a;--text:#f2efe7;--muted:#beb9ad}
+body{background:var(--bg);color:var(--muted);font-size:16px;line-height:1.75}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:var(--text);letter-spacing:-.02em;line-height:1.12}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:500}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:500;margin-bottom:1.25rem}
+h3{font-size:1.35rem;font-weight:600}
+p{max-width:68ch}
+a{color:var(--accent);text-underline-offset:.22em}
+a:focus-visible,button:focus-visible{outline:3px solid #e5c07b;outline-offset:3px;border-radius:2px}
+section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.project-grid{gap:1.25rem}
+.project-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;box-shadow:none;backdrop-filter:none;padding:1.6rem;transition:border-color .2s ease,transform .2s ease}
+.project-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.project-card.featured{border-color:var(--accent);border-top:3px solid var(--accent)}
+.project-type{color:var(--accent);font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.project-stack{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
+.project-stack span{border:1px solid var(--border);border-radius:999px;padding:.18rem .6rem;font-size:.82rem;color:var(--text)}
+@media (max-width:720px){body{font-size:15.5px}.project-grid{grid-template-columns:1fr!important}.project-card{padding:1.25rem}h1{font-size:2.7rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>
+(function(){var m=document.querySelector('meta[name="description"]');if(!m){m=document.createElement('meta');m.name='description';document.head.appendChild(m)}m.content='Ifeoluwa Aiyenigba - IT support and systems professional building practical automation, local-first tools and reliable workplace technology.';var g=document.querySelector('.project-grid');if(g&&!document.querySelector('.project-card.featured')){var a=document.createElement('article');a.className='project-card featured';a.innerHTML='<div class="project-type">Featured project - Local AI / IT Support</div><h3><a href="https://github.com/ifeaiyenigba/it-helpdesk-local-llm">IT Help Desk with Local LLM Smart Fill</a></h3><p>Local-first ticketing system with account-free staff intake, QR phone access, ticket tracking, SLA reports, backups and Ollama Smart Fill with offline fallback.</p><div class="project-stack"><span>Python</span><span>SQLite</span><span>JavaScript</span><span>Ollama</span><span>Docker</span></div>';g.prepend(a)}})();
+</script>
