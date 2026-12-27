@@ -40,6 +40,26 @@ h1{font-family:var(--serif);font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;
 .btn.primary{background:var(--ink);color:#fff}.btn.ghost{background:transparent;color:var(--ink)}
 .btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
 .avail{margin-top:22px;color:var(--muted);font-size:.96rem}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--teal);margin-right:8px;box-shadow:0 0 0 5px var(--sage)}
+
+/* Him advert: field map */
+.heroGrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:44px;align-items:center;max-width:none}
+.fieldmap{position:relative;background:#102a2e;color:#eef6f2;border-radius:34px;padding:28px;overflow:hidden;box-shadow:var(--shadow)}
+.fieldmap:before{content:"";position:absolute;inset:-40% -20% auto auto;width:420px;height:420px;border:1px solid rgba(125,211,192,.35);border-radius:50%;box-shadow:0 0 0 42px rgba(125,211,192,.06),0 0 0 88px rgba(125,211,192,.04)}
+.fm-top{position:relative;display:flex;justify-content:space-between;gap:16px;align-items:start;margin-bottom:22px}
+.fm-top h2{font-family:var(--font);font-size:1.35rem;margin:0;color:#fff;letter-spacing:-.02em}
+.fm-top p{margin:4px 0 0;color:#b9d2ca;font-size:.92rem}
+.fm-badge{flex:none;background:#e9b44c;color:#231a05;font-weight:800;border-radius:999px;padding:7px 12px;font-size:.82rem}
+.sectors{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sector{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:16px;min-height:112px}
+.sector svg{width:28px;height:28px;stroke:#7dd3c0;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.sector b{display:block;color:#fff;font-size:1rem}.sector span{color:#b9d2ca;font-size:.9rem;line-height:1.45;display:block;margin-top:3px}
+.fm-tools{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.fm-tools li{list-style:none;border:1px solid rgba(125,211,192,.45);color:#c9eee4;border-radius:999px;padding:6px 11px;font-size:.84rem;font-weight:700}
+.fm-tools{padding:0}
+.fm-metrics{position:relative;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.16);padding-top:18px;gap:12px}
+.fm-metrics b{display:block;font-size:1.45rem;color:#fff;line-height:1}.fm-metrics span{color:#b9d2ca;font-size:.8rem;line-height:1.35;display:block;margin-top:6px}
+@media(max-width:980px){.heroGrid{grid-template-columns:1fr}.fieldmap{max-width:640px}}
+@media(max-width:560px){.sectors{grid-template-columns:1fr 1fr}.fm-metrics{grid-template-columns:1fr 1fr}.fieldmap{padding:22px}}
 /* Sections */
 section{padding:64px 0;scroll-margin-top:84px}
 h2{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.02em;line-height:1.12;margin:0 0 14px}
@@ -116,6 +136,22 @@ footer{padding:34px 0 48px;color:var(--muted);font-size:.94rem}
 </div>
 <p class="avail"><span class="dot" aria-hidden="true"></span>Open to Lagos and remote roles. One month notice.</p>
 </div>
+<aside class="fieldmap" aria-label="Ifeoluwa Aiyenigba multi-sector IT experience">
+<div class="fm-top"><div><h2>One IT professional.<br>Four operating worlds.</h2><p>Support that travels across sectors, not one workplace.</p></div><span class="fm-badge">11+ sites</span></div>
+<div class="sectors">
+<div class="sector"><svg viewBox="0 0 24 24"><path d="M4 7h16l-1 13H5L4 7Z"/><path d="M8 7a4 4 0 0 1 8 0"/></svg><b>Retail</b><span>Multi-location operations, endpoints and uptime</span></div>
+<div class="sector"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 5.4-9 10-9 10Z"/><path d="M4 12h4l2-3 3 6 2-3h5"/></svg><b>Healthcare</b><span>7 treatment centres, 95% first-contact resolution</span></div>
+<div class="sector"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg><b>University</b><span>150+ lab and CBT systems, teaching support</span></div>
+<div class="sector"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg><b>Security</b><span>200+ users, identity, firewall and access</span></div>
+</div>
+<ul class="fm-tools"><li>Microsoft 365</li><li>Azure</li><li>Networking</li><li>Automation</li><li>PowerShell</li></ul>
+<div class="fm-metrics">
+<div><b>11+</b><span>sites and centres across roles</span></div>
+<div><b>95%</b><span>first-contact resolution</span></div>
+<div><b>98%</b><span>uptime maintained</span></div>
+<div><b>200+</b><span>incidents monthly</span></div>
+</div>
+</aside>
 </div>
 </div>
 
@@ -145,6 +181,17 @@ footer{padding:34px 0 48px;color:var(--muted);font-size:.94rem}
 <p>A local ticketing system staff can use in a few clicks, with ticket-code tracking, reports, daily backup and Smart Fill that turns a plain description into a structured request. Data stays in house.</p>
 <ul class="tags"><li>Help desk</li><li>Local LLM</li><li>Reports</li><li>Backup</li></ul>
 <a href="https://github.com/ifeaiyenigba/it-helpdesk-local-llm">View on GitHub</a>
+</article>
+
+<article class="card">
+<h3>AssetTrack</h3>
+<p>A local Windows IT asset register for any organisation. Discovery scanning finds devices without auto-creating assets, then QR and barcode labels, assignment, lifecycle, warranty and audit tracking keep the register trustworthy.</p>
+<ul class="tags"><li>Asset register</li><li>Discovery</li><li>QR labels</li><li>Windows</li></ul>
+</article>
+<article class="card">
+<h3>Network Device Identifier</h3>
+<p>Scans a local network and identifies devices by IP and MAC address using a full offline vendor library of 40,779 prefixes, with confidence evidence, unknown-device alerts, risk flags and Excel export.</p>
+<ul class="tags"><li>Networking</li><li>Offline OUI</li><li>Risk flags</li><li>Excel export</li></ul>
 </article>
 <article class="card">
 <h3>PowerShell Local Account Provisioning v2.1.1</h3>
